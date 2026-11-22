@@ -1,0 +1,18 @@
+:root{--bg:#CFEFE7;--dot:#BCE7DC;--card:#FFFFFF;--ink:#3A2450;--soft:#5E4D73;--accent:#D63368}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--bg);background-image:radial-gradient(var(--dot) 3px,transparent 3.5px);background-size:28px 28px;color:var(--ink);
+  font-family:ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:28px 16px 48px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+header img{border-radius:18px;box-shadow:0 4px 0 rgba(58,36,80,.15);display:block}
+h1{margin:0;font-size:clamp(28px,6vw,38px);line-height:1.1}
+.sub{margin:4px 0 0;color:var(--soft);font-weight:600}
+.card{background:var(--card);border-radius:22px;padding:18px 20px;margin:0 0 14px;box-shadow:0 5px 0 rgba(58,36,80,.10)}
+.card.big{font-size:18px}
+h2{margin:0 0 8px;font-size:22px}
+h3{margin:16px 0 4px;font-size:17px}
+p{margin:0 0 10px}
+p:last-child{margin-bottom:0}
+a{color:var(--accent);font-weight:700}
+footer{text-align:center;margin-top:20px}
